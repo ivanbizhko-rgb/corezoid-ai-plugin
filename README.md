@@ -2,7 +2,7 @@
 
 A plugin for [Claude Code](https://claude.ai/code) and [Codex](https://openai.com/codex) that connects the [Corezoid](https://corezoid.com) platform to Claude via MCP. Claude gets direct access to Corezoid processes and deep platform knowledge to create, edit, review, and deploy workflows through natural conversation.
 
-> *Not just an MCP wrapper over the Corezoid API — an AI-Native management layer for the platform.*
+> *Not just an MCP wrapper over the Corezoid API — an AI-native management layer for the platform.*
 
 ## What it does
 
